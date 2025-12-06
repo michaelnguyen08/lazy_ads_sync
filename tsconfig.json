@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/proxy"
+    },
+    // {
+    //   "path": "./apps/server-scripts"
+    // },
+    {
+      "path": "./apps/web"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "server-scripts",
+  "version": "0.0.0",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/esm/index.mjs",
+  "module": "./dist/esm/index.mjs",
+  "types": "./dist/esm/index.d.mts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "@google/clasp": "3.1.1",
+    "@types/google-apps-script": "^2.0.7",
+    "apps-script-oauth2": "github:googleworkspace/apps-script-oauth2"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.4",
+    "@types/jsdom": "^27.0.0",
+    "@types/node": "^24.10.1",
+    "tsdown": "^0.16.4",
+    "typescript": "^5.9.3"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/esm/index.mjs",
+      "./package.json": "./package.json"
+    }
+  }
+}
